@@ -1,0 +1,26 @@
+server:
+  host: "0.0.0.0"
+  port: 8080
+
+security:
+  # 提交网络 IP 段白名单，空数组 = 允许所有
+  allowed_subnets: []
+  max_file_size_mb: 50
+  file_expire_hours: 24
+
+printer:
+  default_printer: ""
+  proxy_host_name: "PrintBridge-Agent"
+
+tools:
+  libreoffice_path: "C:\\Program Files\\LibreOffice\\program\\soffice.exe"
+  sumatra_pdf_path: "C:\\Tools\\SumatraPDF\\SumatraPDF.exe"
+
+storage:
+  upload_dir: "./storage/uploads"
+  preview_dir: "./storage/previews"
+  db_path: "./data/print_bridge.db"
+
+cleanup:
+  enabled: true
+  interval_minutes: 60

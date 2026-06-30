@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# Node
+**/node_modules/
+**/dist/
+
+# Runtime data
+**/storage/
+**/data/
+**/logs/
+*.db
+*.db-shm
+*.db-wal
+
+# Build and release artifacts
+**/build/
+**/build_temp/
+**/dist_new/
+*.zip
+*.7z
+*.rar
+v1/build.spec
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
